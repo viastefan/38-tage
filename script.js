@@ -228,34 +228,91 @@
   if (stopBtn) stopBtn.addEventListener("click", function () { setStopped(true); });
   if (restartBtn) restartBtn.addEventListener("click", function () { setStopped(false); });
 
-  /* ---------- Nachricht kopieren ---------- */
+  /* ---------- Kontaktformular: öffnet das Mailprogramm ---------- */
+  // Empfängeradresse hier ändern, falls Stefan eine andere Adresse nutzen will.
+  var CONTACT_EMAIL = "dirnbergerstefan8@gmail.com";
+  var contactForm = document.getElementById("contactForm");
   var copyBtn = document.getElementById("copyBtn");
-  var copyText = document.getElementById("copyText");
   var copyState = document.getElementById("copyState");
   var copyTimer = null;
-  if (copyBtn && copyText) {
+
+  function fieldValue(id) {
+    var el = document.getElementById(id);
+    return el ? el.value.trim() : "";
+  }
+  function composedMessage() {
+    var lines = [fieldValue("contactMessage"), "", "Name: " + fieldValue("contactName")];
+    var company = fieldValue("contactCompany");
+    if (company) lines.push("Firma: " + company);
+    lines.push("E-Mail: " + fieldValue("contactEmail"));
+    return lines.join("\n");
+  }
+  function markInvalid(id, invalid) {
+    var el = document.getElementById(id);
+    if (!el) return null;
+    if (invalid) el.setAttribute("aria-invalid", "true");
+    else el.removeAttribute("aria-invalid");
+    return invalid ? el : null;
+  }
+  function validateForm() {
+    var email = fieldValue("contactEmail");
+    var firstInvalid =
+      markInvalid("contactName", !fieldValue("contactName")) ||
+      markInvalid("contactEmail", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) ||
+      markInvalid("contactMessage", !fieldValue("contactMessage"));
+    // Alle Felder markieren, nicht nur das erste
+    markInvalid("contactName", !fieldValue("contactName"));
+    markInvalid("contactEmail", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+    markInvalid("contactMessage", !fieldValue("contactMessage"));
+    return firstInvalid;
+  }
+  if (contactForm) {
+    contactForm.addEventListener("input", function (e) {
+      if (e.target && e.target.removeAttribute) e.target.removeAttribute("aria-invalid");
+      if (copyState) copyState.textContent = "";
+    });
+    contactForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var invalid = validateForm();
+      if (invalid) {
+        if (copyState) copyState.textContent = "Bitte Name, gültige E-Mail und Nachricht ausfüllen.";
+        invalid.focus();
+        return;
+      }
+      var subject = encodeURIComponent("38 Audit anfragen");
+      var body = encodeURIComponent(composedMessage());
+      if (copyState) copyState.textContent = "Ihr Mailprogramm öffnet sich mit der fertigen Nachricht.";
+      window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + body;
+    });
+  }
+
+  /* ---------- Nachricht kopieren als Fallback ---------- */
+  if (copyBtn) {
     copyBtn.addEventListener("click", function () {
-      var text = copyText.textContent.trim();
+      var text = composedMessage();
       function done() {
         copyBtn.textContent = "Kopiert ✓";
-        if (copyState) copyState.textContent = "Kopiert. Jetzt auf LinkedIn einfügen und senden.";
+        if (copyState) copyState.textContent = "Kopiert. Jetzt in Mail oder LinkedIn einfügen und senden.";
         window.clearTimeout(copyTimer);
-        copyTimer = window.setTimeout(function () { copyBtn.textContent = "Nachricht kopieren"; }, 2500);
+        copyTimer = window.setTimeout(function () { copyBtn.textContent = "Oder Nachricht kopieren"; }, 2500);
       }
       function fail() {
-        if (copyState) copyState.textContent = "Kopieren ging nicht — Text markieren und Strg+C drücken.";
+        if (copyState) copyState.textContent = "Kopieren ging nicht — Nachricht markieren und Strg+C drücken.";
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(done, fail);
       } else {
-        var range = document.createRange();
-        range.selectNodeContents(copyText);
-        var sel = window.getSelection();
-        sel.removeAllRanges();
-        sel.addRange(range);
+        var area = document.createElement("textarea");
+        area.value = text;
+        area.setAttribute("readonly", "");
+        area.style.position = "absolute";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
         try {
           if (document.execCommand("copy")) done(); else fail();
-        } catch (e) { fail(); }
+        } catch (err) { fail(); }
+        document.body.removeChild(area);
       }
     });
   }

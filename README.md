@@ -13,7 +13,11 @@ Statisch, kein Build-Schritt, keine Abhängigkeiten, keine Tracker, keine Cookie
 - `styles.css` — Apple-clean, Bento, Markenblau `#4B65F5` (aus Stefans Screenshot), Weiß, Ink `#0A0C14`
 - `script.js` — Reveal mit Stagger, Mobile-Menü, Scrollspy, echte Demo-Interaktionen
   (Freigabe, Agenten-Schalter synchron mit Console, Freigabe-Regeln als Radiogruppe,
-  Not-Aus mit getrenntem Neustart, Nachricht kopieren)
+  Not-Aus mit getrenntem Neustart) und Kontaktformular ohne Backend: Name, Firma,
+  E-Mail und Nachricht werden beim Absenden als fertige E-Mail im Mailprogramm des
+  Besuchers geöffnet (`mailto:`), Fallback „Oder Nachricht kopieren“ plus LinkedIn.
+  Empfänger steht als Konstante `CONTACT_EMAIL` oben im Kontaktformular-Abschnitt
+  von `script.js` und kann dort leicht geändert werden.
 - `favicon.svg` — Logo-Zeichen weiß auf Markenblau
 - `og-38-tage.png` — Social-Vorschau 1200 × 630
 - `404.html` — ruhige Fehlerseite
@@ -36,15 +40,27 @@ Repo mit Vercel verbinden, Framework-Preset **Other**, kein Build-Command,
 Output-Verzeichnis ist das Repo-Root. Jeder Push auf `main` geht live.
 
 **Wichtig bei Änderungen:** `styles.css` und `script.js` werden immutable gecacht.
-Bei jeder Änderung die Version in `index.html` erhöhen (`styles.css?v=3`,
+Bei jeder Änderung die Version in `index.html` erhöhen (aktuell `styles.css?v=3`,
 `script.js?v=3`), sonst sehen Besucher alte Dateien.
+
+## Später: echtes Formular mit Backend
+
+Aktuell kein Backend, keine Tracker, Besucher sendet selbst über sein Mailprogramm.
+Für direkten Versand von der Seite später eine Vercel Serverless Function
+`api/contact.js` ergänzen, die das Formular per `fetch` entgegennimmt und über
+Resend versendet. Der Resend-API-Key gehört ausschließlich als Environment
+Variable `RESEND_API_KEY` in die Vercel-Projekteinstellungen — niemals in den
+Code oder ins Frontend. Dazu Absender-Domain bei Resend verifizieren,
+Server-Validierung, Honeypot und Rate-Limit einbauen und Datenschutztext
+entsprechend ergänzen.
 
 ## Vor öffentlichem Launch noch offen
 
 - Impressum und Datenschutz mit echten Angaben ergänzen (Footer-Links)
 - Finale Domain: Canonical, `og:url`, `robots.txt`, `sitemap.xml` eintragen
 - Audit-Festpreis entscheiden (Website nennt bewusst keine Zahl)
-- Kontaktweg final: aktuell LinkedIn-Profil + forma-si.de + Kopier-Nachricht
+- Kontaktweg final: aktuell Eingabefeld mit Mailprogramm-Versand + LinkedIn-Profil
+  + forma-si.de + Kopier-Fallback; Empfängeradresse in `script.js` prüfen
 
 ## Regeln
 
