@@ -2,20 +2,38 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>38 Tage — Agenten arbeiten. 38 Tage steuert.</title>
-<meta name="description" content="38 Tage ist die Steuerungs- und Betriebsschicht für KI-Agenten im Unternehmen. Rechte, Freigabe, Protokoll, Not-Aus. In 38 Tagen installiert.">
+<meta name="description" content="38 Tage ist die Steuerungs- und Betriebsschicht für KI-Agenten in Unternehmen im DACH-Raum. Rechte, Freigabe, Protokoll, Not-Aus. In 38 Tagen installiert.">
 <meta name="theme-color" content="#ffffff">
+<meta name="robots" content="index,follow">
 <meta property="og:title" content="38 Tage — Agenten arbeiten. 38 Tage steuert.">
-<meta property="og:description" content="Orchestrierung und Kontrolle für KI-Agenten im Unternehmen. Rechte, Freigabe, Protokoll, Not-Aus.">
+<meta property="og:description" content="Orchestrierung und Kontrolle für KI-Agenten im Unternehmen. Wer darf was. Wer gibt frei. Wer hat es getan.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="38 Tage">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="og-38-tage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="38 Tage — Agenten arbeiten. 38 Tage steuert.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="38 Tage — Agenten arbeiten. 38 Tage steuert.">
+<meta name="twitter:description" content="Orchestrierung und Kontrolle für KI-Agenten im Unternehmen. Rechte, Freigabe, Protokoll, Not-Aus.">
+<meta name="twitter:image" content="og-38-tage.png">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
+<script>document.documentElement.classList.add("js");</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"38 Tage","slogan":"Agenten arbeiten. 38 Tage steuert.","founder":{"@type":"Person","name":"Stefan Dirnberger"},"areaServed":"DACH"},
+{"@type":"WebSite","name":"38 Tage","inLanguage":"de-DE"}
+]}
+</script>
 </head>
-<body>
+<body id="top">
+<a class="skip-link" href="#inhalt">Zum Inhalt</a>
 
-<!-- Logo-Zeichen: offene 3 links, geschlossene 8 rechts, gemeinsames Zentrum -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
   <symbol id="mark" viewBox="0 0 694 352">
     <g fill="currentColor">
       <rect x="112" y="0" width="202" height="64" rx="16"/>
@@ -38,209 +56,233 @@
 </svg>
 
 <header class="nav">
-  <a class="nav-brand" href="#top" aria-label="38 Tage Startseite">
-    <svg class="mark mark-blue" aria-hidden="true"><use href="#mark"/></svg>
+  <a class="nav-brand" href="#top" aria-label="38 Tage — nach oben">
+    <svg class="mark mark-blue" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
     <span>38&nbsp;Tage</span>
   </a>
   <nav class="nav-links" aria-label="Hauptnavigation">
-    <a href="#problem">Problem</a>
-    <a href="#system">System</a>
-    <a href="#ablauf">38 Tage</a>
-    <a href="#angebot">Angebot</a>
-    <a href="#fragen">Fragen</a>
+    <a href="#system" data-spy="system">System</a>
+    <a href="#ablauf" data-spy="ablauf">Ablauf</a>
+    <a href="#angebot" data-spy="angebot">Angebot</a>
+    <a href="#fragen" data-spy="fragen">Fragen</a>
   </nav>
-  <a class="nav-cta" href="#gespraech">Erstgespräch</a>
+  <div class="nav-actions">
+    <a class="nav-cta" href="#gespraech">38 Audit</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuOverlay" aria-label="Menü öffnen">
+      <span></span><span></span>
+    </button>
+  </div>
 </header>
 
-<main id="top">
+<div class="menu-overlay" id="menuOverlay" hidden>
+  <nav aria-label="Mobile Navigation">
+    <a href="#problem">Problem</a>
+    <a href="#system">System</a>
+    <a href="#ablauf">Ablauf</a>
+    <a href="#angebot">Angebot</a>
+    <a href="#fragen">Fragen</a>
+    <a href="#gespraech">38 Audit anfragen</a>
+  </nav>
+</div>
 
-  <!-- Hero -->
-  <section class="hero">
-    <svg class="mark mark-blue hero-mark reveal" aria-hidden="true"><use href="#mark"/></svg>
-    <h1 class="reveal">Agenten arbeiten.<br>38 Tage steuert.</h1>
-    <p class="hero-sub reveal">Die Steuerungs- und Betriebsschicht für KI-Agenten in deinem Unternehmen. Rechte, Freigabe, Protokoll, Not-Aus.</p>
-    <div class="hero-actions reveal">
-      <a class="btn" href="#gespraech">Erstgespräch</a>
-      <a class="link-arrow" href="#system">Das System ansehen <span aria-hidden="true">›</span></a>
+<main id="inhalt">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <svg class="mark mark-blue hero-mark" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
+    <h1 id="hero-title">Agenten arbeiten.<br>38 Tage steuert.</h1>
+    <p class="hero-sub">Die Steuerungsschicht für KI-Agenten in Ihrem Unternehmen. Wer darf was. Wer gibt frei. Wer hat es getan.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#gespraech">38 Audit anfragen</a>
+      <a class="link-arrow" href="#system">So funktioniert es <span aria-hidden="true">›</span></a>
     </div>
 
-    <div class="console reveal" role="img" aria-label="Steuerungs-Oberfläche: Agenten mit Rechten, Freigabe-Status und Protokoll">
+    <div class="console reveal" aria-label="Beispiel einer Steuerungsoberfläche">
       <div class="console-bar">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <svg class="mark mark-blue console-mark" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
         <span class="console-title">38 Tage — Steuerung</span>
-        <span class="console-state" id="consoleState">Läuft</span>
+        <span class="console-state" id="consoleState" role="status">Läuft</span>
       </div>
       <div class="console-body">
         <div class="console-col">
-          <p class="console-head">Agenten</p>
-          <div class="agent"><span class="agent-name">Posteingang</span><span class="pill pill-on">Aktiv</span></div>
-          <div class="agent"><span class="agent-name">Anfragen</span><span class="pill pill-on">Aktiv</span></div>
-          <div class="agent"><span class="agent-name">Dokumente</span><span class="pill pill-ask">Fragt</span></div>
-          <div class="agent"><span class="agent-name">Zahlungen</span><span class="pill pill-off">Verboten</span></div>
+          <h2 class="console-head">Agenten</h2>
+          <div class="agent"><span class="agent-name"><i class="status-dot is-on" aria-hidden="true"></i>Posteingang</span><span class="pill pill-on" data-agent-pill="posteingang">Aktiv</span></div>
+          <div class="agent"><span class="agent-name"><i class="status-dot is-on" aria-hidden="true"></i>Anfragen</span><span class="pill pill-on" data-agent-pill="anfragen">Aktiv</span></div>
+          <div class="agent"><span class="agent-name"><i class="status-dot is-ask" aria-hidden="true"></i>Dokumente</span><span class="pill pill-ask" data-agent-pill="dokumente">Fragt</span></div>
+          <div class="agent"><span class="agent-name"><i class="status-dot is-off" aria-hidden="true"></i>Zahlungen</span><span class="pill pill-off" data-agent-pill="zahlungen">Verboten</span></div>
         </div>
         <div class="console-col">
-          <p class="console-head">Freigabe</p>
-          <div class="approval">
-            <p>Angebot an Kunde senden?</p>
+          <h2 class="console-head">Freigabe</h2>
+          <div class="approval" id="approvalCard">
+            <p id="approvalText">Angebot an Kunde senden?</p>
             <div class="approval-btns">
-              <span class="chip chip-yes">Freigeben</span>
-              <span class="chip">Ablehnen</span>
+              <button class="chip chip-yes" id="approveBtn" type="button">Freigeben</button>
+              <button class="chip" id="rejectBtn" type="button">Ablehnen</button>
             </div>
+            <p class="approval-state" id="approvalState" role="status"></p>
           </div>
-          <p class="console-head console-head-2">Protokoll</p>
-          <ul class="log">
-            <li><span>09:41</span> Anfrage sortiert</li>
-            <li><span>09:42</span> Antwort entworfen</li>
-            <li><span>09:43</span> Freigabe angefragt</li>
+          <h2 class="console-head console-head-2">Protokoll</h2>
+          <ul class="log" id="consoleLog">
+            <li><time datetime="09:43">09:43</time><span>Freigabe angefragt</span></li>
+            <li><time datetime="09:42">09:42</time><span>Antwort entworfen</span></li>
+            <li><time datetime="09:41">09:41</time><span>Anfrage sortiert</span></li>
           </ul>
         </div>
       </div>
     </div>
+    <p class="console-caption reveal">Beispieloberfläche. Tippen Sie auf Freigeben — so fühlt sich Kontrolle an.</p>
   </section>
 
-  <!-- Problem -->
-  <section class="section" id="problem">
-    <h2 class="reveal">Nicht Intelligenz fehlt.<br><span class="grey">Kontrolle fehlt.</span></h2>
-    <p class="lead reveal">Muse und Claude lösen die Aufgabe. Sie lösen nicht die Frage, wer alle Agenten steuert — mit welchen Rechten, welcher Freigabe und welchem Nachweis.</p>
+  <section class="section" id="problem" aria-labelledby="problem-title">
+    <h2 id="problem-title" class="reveal">Nicht Intelligenz fehlt.<br><span class="grey">Kontrolle fehlt.</span></h2>
+    <p class="lead reveal">Copilot, ChatGPT und Claude lösen Aufgaben. Sie lösen nicht, wer Ihre Agenten steuert.</p>
     <div class="problem-grid">
-      <div class="problem reveal"><h3>Schatten-KI</h3><p>Das Team nutzt KI über private Konten. Ohne Freigabe. Ohne Übersicht.</p></div>
-      <div class="problem reveal"><h3>Offene Zugriffe</h3><p>Agenten dürfen an Mail, CRM und Dateien. Niemand hat definiert, was sie dürfen.</p></div>
-      <div class="problem reveal"><h3>Kein Nachweis</h3><p>Wer hat gestartet, gesehen, geändert, freigegeben? Kein Protokoll, keine Antwort.</p></div>
-      <div class="problem reveal"><h3>Kein Not-Aus</h3><p>Wenn ein Agent falsch läuft, stoppt ihn niemand. Haften tut die Geschäftsführung.</p></div>
+      <article class="problem reveal"><h3>Schatten-KI</h3><p>Ihr Team nutzt KI längst. Über private Konten. Ohne Übersicht.</p></article>
+      <article class="problem reveal"><h3>Offene Zugriffe</h3><p>Agenten hängen an Mail, CRM und Dateien. Definiert hat das niemand.</p></article>
+      <article class="problem reveal"><h3>Kein Nachweis</h3><p>Wer hat gestartet, gesehen, geändert? Keine Antwort.</p></article>
+      <article class="problem reveal"><h3>Kein Not-Aus</h3><p>Läuft ein Agent falsch, stoppt ihn niemand. Die Verantwortung bleibt bei der Geschäftsführung.</p></article>
     </div>
   </section>
 
-  <!-- System / Bento -->
-  <section class="section" id="system">
-    <h2 class="reveal">Eine Schicht.<br><span class="grey">Zwischen Menschen, Agenten und Tools.</span></h2>
+  <section class="statement" aria-label="Die drei Regeln">
+    <p class="statement-line reveal"><span>Erlaubt.</span> <span class="statement-blue">Fragen.</span> <span>Verboten.</span></p>
+    <p class="lead reveal">Drei Regeln für jede Aktion. Mehr braucht es nicht.</p>
+  </section>
+
+  <section class="section" id="system" aria-labelledby="system-title">
+    <h2 id="system-title" class="reveal">Eine Schicht.<br><span class="grey">Für alle Agenten.</span></h2>
 
     <div class="bento">
       <article class="tile tile-wide reveal">
         <h3>Identität &amp; Rechte</h3>
-        <p>Jeder Agent hat einen Namen, einen Verantwortlichen und nur die Zugriffe, die er braucht.</p>
+        <p>Jeder Agent: ein Name, ein Verantwortlicher, nur die Zugriffe, die er braucht.</p>
         <div class="mini mini-agents">
-          <div class="agent"><span class="agent-name">Posteingang</span><button class="switch is-on" type="button" aria-label="Agent Posteingang umschalten" aria-pressed="true"><span></span></button></div>
-          <div class="agent"><span class="agent-name">Anfragen</span><button class="switch is-on" type="button" aria-label="Agent Anfragen umschalten" aria-pressed="true"><span></span></button></div>
-          <div class="agent"><span class="agent-name">Dokumente</span><button class="switch" type="button" aria-label="Agent Dokumente umschalten" aria-pressed="false"><span></span></button></div>
-        </div>
-      </article>
-
-      <article class="tile reveal">
-        <h3>Freigabe</h3>
-        <p>Du entscheidest, was allein läuft, was fragt und was nie geht.</p>
-        <div class="mini">
-          <div class="segmented" role="group" aria-label="Freigabe-Regel wählen">
-            <button type="button" data-rule="erlaubt" class="is-active">Erlaubt</button>
-            <button type="button" data-rule="fragen">Fragen</button>
-            <button type="button" data-rule="verboten">Verboten</button>
+          <div class="agent">
+            <span class="agent-name">Posteingang <em class="agent-state" data-agent-state="posteingang">Aktiv</em></span>
+            <button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Agent Posteingang" data-agent-switch="posteingang"><span></span></button>
           </div>
-          <p class="rule-text" id="ruleText">Läuft ohne Rückfrage. Protokolliert.</p>
+          <div class="agent">
+            <span class="agent-name">Dokumente <em class="agent-state" data-agent-state="dokumente">Aus</em></span>
+            <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Agent Dokumente" data-agent-switch="dokumente"><span></span></button>
+          </div>
         </div>
       </article>
 
-      <article class="tile reveal">
+      <article class="tile tile-narrow reveal">
+        <h3>Freigabe</h3>
+        <p>Sie entscheiden: läuft allein, fragt vorher, geht nie.</p>
+        <div class="mini">
+          <p class="mini-example">Beispiel: Angebot senden</p>
+          <div class="segmented" role="radiogroup" aria-label="Freigabe-Regel für eine Aktion">
+            <button type="button" role="radio" aria-checked="true" data-rule="erlaubt" class="is-active">Erlaubt</button>
+            <button type="button" role="radio" aria-checked="false" data-rule="fragen" tabindex="-1">Fragen</button>
+            <button type="button" role="radio" aria-checked="false" data-rule="verboten" tabindex="-1">Verboten</button>
+          </div>
+          <p class="rule-text" id="ruleText" aria-live="polite">Läuft ohne Rückfrage. Protokolliert.</p>
+        </div>
+      </article>
+
+      <article class="tile tile-narrow reveal">
         <h3>Protokoll</h3>
-        <p>Jede Aktion nachvollziehbar. Für Geschäftsführung, Datenschutz und Audit.</p>
+        <p>Jede Aktion nachvollziehbar. Für Geschäftsführung, Datenschutz, Audit.</p>
         <ul class="log mini">
-          <li><span>09:41</span> Anfrage sortiert</li>
-          <li><span>09:42</span> Antwort entworfen</li>
-          <li><span>09:43</span> Freigegeben von dir</li>
+          <li><time datetime="09:41">09:41</time><span>Anfrage sortiert</span></li>
+          <li><time datetime="09:42">09:42</time><span>Antwort entworfen</span></li>
+          <li><time datetime="09:44">09:44</time><span>Freigegeben von Ihnen</span></li>
         </ul>
       </article>
 
-      <article class="tile reveal">
-        <h3>Not-Aus &amp; Rollback</h3>
-        <p>Ein Knopf stoppt alles. Änderungen lassen sich zurücknehmen.</p>
+      <article class="tile tile-narrow reveal">
+        <h3>Not-Aus</h3>
+        <p>Ein Knopf stoppt alles. Änderungen sind umkehrbar.</p>
         <div class="mini">
-          <button class="stop-btn" id="stopBtn" type="button">Not-Aus</button>
-          <p class="stop-text" id="stopText">Alle Agenten laufen unter Kontrolle.</p>
+          <button class="stop-btn" id="stopBtn" type="button" aria-pressed="false">Not-Aus</button>
+          <button class="restart-btn" id="restartBtn" type="button" hidden>Agenten wieder starten</button>
+          <p class="stop-text" id="stopText" role="status">Ein Klick. Alle Agenten stoppen sofort.</p>
         </div>
       </article>
 
-      <article class="tile reveal">
-        <h3>Daten &amp; Gedächtnis</h3>
-        <p>Bei deinem Unternehmen. Nicht beim Modellanbieter.</p>
-        <div class="mini mini-vault">
-          <svg class="mark mark-blue mini-mark" aria-hidden="true"><use href="#mark"/></svg>
-          <span>Deine Daten bleiben deine.</span>
-        </div>
+      <article class="tile tile-narrow reveal">
+        <h3>Ihre Daten</h3>
+        <p>Daten und Gedächtnis bleiben bei Ihnen. Nicht beim Modellanbieter.</p>
+        <ul class="fact-list mini">
+          <li><span>Regeln</span><strong>Gehören Ihnen</strong></li>
+          <li><span>Protokolle</span><strong>Exportierbar</strong></li>
+          <li><span>Gedächtnis</span><strong>Bei Ihnen</strong></li>
+        </ul>
       </article>
 
       <article class="tile tile-wide reveal">
         <h3>Modellwechsel ohne Systemwechsel</h3>
-        <p>Heute Muse, morgen ein anderes Modell. Rechte, Freigaben und Protokolle bleiben.</p>
+        <p>Heute Claude, morgen ein anderes Modell. Ihre Regeln, Freigaben und Protokolle bleiben.</p>
         <div class="mini mini-models">
-          <span class="model is-active">Muse</span>
-          <span class="model">ChatGPT</span>
-          <span class="model">Gemini</span>
-          <span class="model">Eigenes Modell</span>
+          <svg class="mark mark-blue mini-mark" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
+          <p class="model-line">Copilot · ChatGPT · Claude · eigenes Modell</p>
         </div>
       </article>
     </div>
   </section>
 
-  <!-- Kontrolle Statement -->
-  <section class="statement">
-    <p class="statement-line reveal"><span>Erlaubt.</span> <span>Fragen.</span> <span>Verboten.</span></p>
-    <p class="lead reveal">Drei Regeln für jede Aktion. Mehr braucht es nicht, um Agenten sicher arbeiten zu lassen.</p>
-  </section>
-
-  <!-- Ablauf -->
-  <section class="section" id="ablauf">
-    <h2 class="reveal">In 38 Tagen installiert.</h2>
+  <section class="section" id="ablauf" aria-labelledby="ablauf-title">
+    <h2 id="ablauf-title" class="reveal">In 38 Tagen.<br><span class="grey">Nicht in 38 Meetings.</span></h2>
     <ol class="timeline">
       <li class="reveal"><span class="day">Tag 1–7</span><div><h3>Sehen</h3><p>Welche Agenten, Tools und Zugriffe gibt es schon? Wo läuft Schatten-KI?</p></div></li>
       <li class="reveal"><span class="day">Tag 8–21</span><div><h3>Ordnen</h3><p>Rechte, Freigabe-Regeln und Verantwortliche für jeden Agenten festlegen.</p></div></li>
-      <li class="reveal"><span class="day">Tag 22–38</span><div><h3>Steuern</h3><p>Schicht live schalten, Protokoll und Not-Aus testen, Team einweisen.</p></div></li>
-      <li class="reveal"><span class="day">Ab Tag 39</span><div><h3>Betreiben</h3><p>Monatlich überwachen, Regeln anpassen, neue Agenten sauber aufnehmen.</p></div></li>
+      <li class="reveal"><span class="day">Tag 22–38</span><div><h3>Steuern</h3><p>Live schalten. Protokoll und Not-Aus testen. Team einweisen.</p></div></li>
+      <li class="timeline-after reveal"><span class="day">Ab Tag 39</span><div><h3>Betreiben</h3><p>Operate: überwachen, Regeln pflegen, neue Agenten nur noch geregelt aufnehmen.</p></div></li>
     </ol>
   </section>
 
-  <!-- Angebot -->
-  <section class="section" id="angebot">
-    <h2 class="reveal">Drei Schritte.<br><span class="grey">Kein großes Projekt.</span></h2>
+  <section class="section" id="angebot" aria-labelledby="angebot-title">
+    <h2 id="angebot-title" class="reveal">Beginnen Sie<br><span class="grey">mit dem Audit.</span></h2>
     <div class="offer-grid">
       <article class="offer reveal">
         <h3>38 Audit</h3>
-        <p>Bestandsaufnahme deiner Agenten, Zugriffe und Risiken. Mit klarer Empfehlung, was zuerst zu regeln ist.</p>
+        <p>Bestandsaufnahme: Agenten, Zugriffe, Risiken.</p>
+        <p class="offer-result">Sie erhalten: Agenten-Inventar, Rechte-Matrix und die priorisierte Liste, was zuerst zu regeln ist.</p>
         <a class="link-arrow" href="#gespraech">Audit anfragen <span aria-hidden="true">›</span></a>
       </article>
-      <article class="offer reveal">
+      <article class="offer offer-blue reveal">
         <h3>38 Tage Installation</h3>
-        <p>Die Steuerungs- und Betriebsschicht wird in 38 Tagen in deinem Unternehmen installiert.</p>
-        <a class="link-arrow" href="#gespraech">Installation besprechen <span aria-hidden="true">›</span></a>
+        <p>Die Steuerungsschicht, in 38 Tagen in Ihrem Unternehmen installiert. Festpreis nach dem Audit.</p>
+        <p class="offer-result">Ergebnis: Regeln, Protokoll und Not-Aus laufen.</p>
+        <a class="link-arrow link-white" href="#ablauf">So läuft die Installation <span aria-hidden="true">›</span></a>
       </article>
       <article class="offer reveal">
         <h3>Operate</h3>
-        <p>Monatlicher Betrieb: Überwachung, Regelpflege und Aufnahme neuer Agenten.</p>
+        <p>Monatlicher Betrieb: Überwachung, Regelpflege, neue Agenten.</p>
+        <p class="offer-result">Ergebnis: Neue Agenten kommen nur noch geregelt dazu.</p>
         <a class="link-arrow" href="#gespraech">Operate besprechen <span aria-hidden="true">›</span></a>
       </article>
     </div>
-    <p class="abgrenzung reveal">Kein neues Modell. Kein weiterer Agent.<br><span class="grey">38 Tage steuert die Agenten, die du schon hast — und alle, die kommen.</span></p>
+    <p class="abgrenzung reveal">Kein neues Modell. Kein weiterer Agent.<br><span class="grey">38 Tage steuert die Agenten, die Sie schon haben — und alle, die kommen.</span></p>
   </section>
 
-  <!-- FAQ -->
-  <section class="section" id="fragen">
-    <h2 class="reveal">Fragen.</h2>
+  <section class="section" id="fragen" aria-labelledby="fragen-title">
+    <h2 id="fragen-title" class="reveal">Fragen.</h2>
     <div class="faq">
-      <details class="reveal"><summary>Ersetzt 38 Tage Muse oder ChatGPT?</summary><p>Nein. 38 Tage sitzt darüber und steuert alle Modelle und Agenten nach denselben Regeln — unabhängig vom Anbieter.</p></details>
-      <details class="reveal"><summary>Was ist mit DSGVO und EU AI Act?</summary><p>Rechte, Freigaben und Protokolle schaffen die Nachweise, die DSGVO und EU AI Act verlangen. Daten und Gedächtnis bleiben bei deinem Unternehmen.</p></details>
-      <details class="reveal"><summary>Für wen ist das?</summary><p>Für Unternehmen, in denen KI schon genutzt wird — oft über private Konten — und die jetzt Ordnung, Kontrolle und Nachweis brauchen.</p></details>
-      <details class="reveal"><summary>Wie startet es?</summary><p>Mit dem 38 Audit: Bestandsaufnahme und klare Empfehlung. Danach entscheidest du über die Installation in 38 Tagen.</p></details>
-      <details class="reveal"><summary>Was kostet es?</summary><p>Festpreis nach dem Audit, passend zu Größe und Agenten-Anzahl. Keine Überraschungen, keine Stundenabrechnung.</p></details>
+      <details class="reveal" name="faq" open><summary>Ersetzt 38 Tage Copilot, ChatGPT oder Claude?</summary><p>Nein. 38 Tage sitzt darüber und steuert alle Modelle nach denselben Regeln — unabhängig vom Anbieter.</p></details>
+      <details class="reveal" name="faq"><summary>Wir haben noch gar keine Agenten. Zu früh?</summary><p>Wenn Ihr Team schon KI nutzt, nein. Dann regeln wir zuerst, was bereits läuft.</p></details>
+      <details class="reveal" name="faq"><summary>Was ist mit DSGVO und EU AI Act?</summary><p>Rechte, Freigaben und Protokolle schaffen die Grundlage für die Nachweise, die beide verlangen. Ihre Daten bleiben bei Ihnen.</p></details>
+      <details class="reveal" name="faq"><summary>Müssen wir unsere Tools wechseln?</summary><p>Nein. 38 Tage arbeitet mit den Tools, die Sie haben.</p></details>
+      <details class="reveal" name="faq"><summary>Was kostet es?</summary><p>Das Audit ist der feste erste Schritt. Die Installation wird danach als Festpreis angeboten — keine Stundenabrechnung, keine Überraschungen im Nachhinein.</p></details>
+      <details class="reveal" name="faq"><summary>Wie startet es?</summary><p>Mit einem 30-minütigen Erstgespräch. Danach entscheiden Sie über das Audit.</p></details>
     </div>
   </section>
 
-  <!-- Finale -->
-  <section class="finale" id="gespraech">
-    <svg class="mark mark-white finale-mark reveal" aria-hidden="true"><use href="#mark"/></svg>
-    <h2 class="reveal">Agenten arbeiten.<br>38 Tage steuert.</h2>
-    <p class="finale-sub reveal">Kostenloses Erstgespräch. Wir schauen gemeinsam, welche Agenten bei dir schon laufen — und was zuerst zu regeln ist.</p>
+  <section class="finale" id="gespraech" aria-labelledby="gespraech-title">
+    <svg class="mark mark-white finale-mark reveal" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
+    <h2 id="gespraech-title" class="reveal">Agenten arbeiten.<br>38 Tage steuert.</h2>
+    <p class="finale-sub reveal">30 Minuten. Wir schauen, welche Agenten bei Ihnen schon laufen — und was zuerst zu regeln ist.</p>
+    <div class="finale-actions reveal">
+      <a class="btn btn-white" href="https://www.linkedin.com/in/stefan-dirnberger-52666b455/" target="_blank" rel="noopener">Auf LinkedIn schreiben</a>
+      <a class="link-arrow link-white" href="https://www.forma-si.de" target="_blank" rel="noopener">forma-si.de <span aria-hidden="true">›</span></a>
+    </div>
     <div class="copy-box reveal">
-      <p id="copyText">Hallo Stefan, ich interessiere mich für 38 Tage und das 38 Audit. Bei uns läuft KI schon, aber ohne klare Steuerung. Wann passt ein kurzes Erstgespräch?</p>
-      <button class="btn btn-white" id="copyBtn" type="button">Nachricht kopieren</button>
+      <p id="copyText">Hallo Stefan, ich interessiere mich für 38 Tage und das 38 Audit. Wann passt ein kurzes Erstgespräch?</p>
+      <button class="btn btn-blue" id="copyBtn" type="button">Nachricht kopieren</button>
       <p class="copy-state" id="copyState" aria-live="polite"></p>
     </div>
+    <p class="finale-person reveal">Stefan Dirnberger · Forma SI · seit 2018 Web &amp; Software · Kumhausen bei Landshut, remote im DACH-Raum</p>
   </section>
 
 </main>
@@ -248,19 +290,19 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-brand">
-      <svg class="mark mark-blue" aria-hidden="true"><use href="#mark"/></svg>
+      <svg class="mark mark-blue" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
       <span>38 Tage</span>
     </div>
-    <p>Host Stefan Dirnberger · Forma SI · Kumhausen bei Landshut · Remote im DACH-Raum</p>
+    <p>Stefan Dirnberger · Forma SI · Kumhausen bei Landshut · Remote im DACH-Raum</p>
     <nav aria-label="Footer">
-      <a href="#problem">Problem</a>
       <a href="#system">System</a>
-      <a href="#ablauf">38 Tage</a>
-      <a href="#gespraech">Erstgespräch</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#angebot">Angebot</a>
+      <a href="#gespraech">38 Audit</a>
     </nav>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js?v=2"></script>
 </body>
 </html>
