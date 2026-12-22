@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>System — 38 Tage</title><meta name="description" content="Die Steuerungsschicht über allen KI-Agenten: Register, Rechte, Freigabe, Protokoll, Not-Aus, Daten und Modellwechsel.">
+<meta name="theme-color" content="#ffffff"><meta name="robots" content="index,follow"><link rel="canonical" href="https://38-tage.vercel.app/system"><meta property="og:url" content="https://38-tage.vercel.app/system">
+<meta property="og:title" content="System — 38 Tage"><meta property="og:description" content="Die Steuerungsschicht über allen KI-Agenten: Register, Rechte, Freigabe, Protokoll, Not-Aus, Daten und Modellwechsel.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="38 Tage"><meta property="og:locale" content="de_DE">
+<meta property="og:image" content="/og-38-tage.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="System — 38 Tage"><meta name="twitter:description" content="Die Steuerungsschicht über allen KI-Agenten: Register, Rechte, Freigabe, Protokoll, Not-Aus, Daten und Modellwechsel."><meta name="twitter:image" content="/og-38-tage.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v=4">
+<script>document.documentElement.classList.add("js");</script></head>
+<body><a class="skip-link" href="#inhalt">Zum Inhalt</a><svg class="svg-sprite" aria-hidden="true" focusable="false"><symbol id="mark" viewBox="0 0 694 352"><g fill="currentColor"><rect x="112" y="0" width="202" height="64" rx="16"/><rect x="112" y="288" width="202" height="64" rx="16"/><rect x="160" y="144" width="154" height="64" rx="16"/><rect x="314" y="64" width="64" height="80"/><rect x="314" y="208" width="64" height="80"/><rect x="250" y="0" width="64" height="352" rx="16"/><rect x="378" y="0" width="240" height="64" rx="16"/><rect x="378" y="144" width="240" height="64" rx="16"/><rect x="378" y="288" width="240" height="64" rx="16"/><rect x="378" y="0" width="64" height="352" rx="16"/><rect x="554" y="0" width="64" height="352" rx="16"/><rect x="6" y="86" width="100" height="56" rx="16"/><rect x="6" y="210" width="100" height="56" rx="16"/><rect x="588" y="86" width="100" height="56" rx="16"/><rect x="588" y="210" width="100" height="56" rx="16"/></g></symbol></svg>
+<header class="nav"><a class="nav-brand" href="/" aria-label="38 Tage — Startseite"><svg class="mark mark-blue" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg><span>38&nbsp;Tage</span></a>
+<nav class="nav-links" aria-label="Hauptnavigation"><a href="/system" aria-current="page">System</a><a href="/audit">Audit</a><a href="/38-tage">38 Tage</a><a href="/kontrolle">Kontrolle</a><a href="/faq">FAQ</a></nav>
+<div class="nav-actions"><a class="nav-cta" href="/kontakt">Audit anfragen</a><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuOverlay" aria-label="Menü öffnen"><span></span><span></span></button></div></header>
+<div class="menu-overlay" id="menuOverlay" hidden><nav aria-label="Mobile Navigation"><a href="/system">System</a><a href="/audit">Audit</a><a href="/38-tage">38 Tage</a><a href="/kontrolle">Kontrolle</a><a href="/faq">FAQ</a><a href="/kontakt">38 Audit anfragen</a></nav></div><main id="inhalt"><section class="page-hero"><svg class="mark mark-blue page-mark" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg><h1>Eine Schicht.<br><span class="grey">Für alle Agenten.</span></h1><p class="hero-sub">ChatGPT, Claude, Gemini, Copilot, Muse und eigene. Dieselben Regeln für alle.</p></section>
+<section class="section"><div class="bento">
+<article class="tile tile-wide reveal"><h3>Agenten-Register &amp; Rechte</h3><p>Alle Agenten an einem Ort. Nur die Zugriffe, die jeder braucht.</p>
+<div class="mini mini-agents">
+<div class="agent"><span class="agent-name">Posteingang <em class="agent-state" data-agent-state="posteingang">Aktiv</em></span><button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Agent Posteingang" data-agent-switch="posteingang"><span></span></button></div>
+<div class="agent"><span class="agent-name">Dokumente <em class="agent-state" data-agent-state="dokumente">Aus</em></span><button class="switch" type="button" role="switch" aria-checked="false" aria-label="Agent Dokumente" data-agent-switch="dokumente"><span></span></button></div>
+</div></article>
+<article class="tile tile-narrow reveal"><h3>Freigabe</h3><p>Läuft allein. Fragt vorher. Geht nie.</p>
+<div class="mini"><div class="segmented" role="radiogroup" aria-label="Freigabe-Regel">
+<button type="button" role="radio" aria-checked="true" data-rule="erlaubt" class="is-active">Erlaubt</button>
+<button type="button" role="radio" aria-checked="false" data-rule="fragen" tabindex="-1">Fragen</button>
+<button type="button" role="radio" aria-checked="false" data-rule="verboten" tabindex="-1">Verboten</button></div>
+<p class="rule-text" id="ruleText" aria-live="polite">Läuft ohne Rückfrage. Protokolliert.</p></div></article>
+<article class="tile tile-narrow reveal"><h3>Protokoll</h3><p>Jede Aktion nachvollziehbar.</p>
+<ul class="log mini"><li><time datetime="09:41">09:41</time><span>Anfrage sortiert</span></li><li><time datetime="09:42">09:42</time><span>Antwort entworfen</span></li><li><time datetime="09:44">09:44</time><span>Freigegeben von Ihnen</span></li></ul></article>
+<article class="tile tile-narrow reveal"><h3>Not-Aus</h3><p>Ein Knopf stoppt alles.</p>
+<div class="mini"><button class="stop-btn" id="stopBtn" type="button" aria-pressed="false">Not-Aus</button>
+<button class="restart-btn" id="restartBtn" type="button" hidden>Agenten wieder starten</button>
+<p class="stop-text" id="stopText" role="status">Ein Klick. Alle Agenten stoppen sofort.</p></div></article>
+<article class="tile tile-narrow reveal"><h3>Ihre Daten</h3><p>Daten und Gedächtnis bleiben bei Ihnen.</p>
+<ul class="fact-list mini"><li><span>Regeln</span><strong>Gehören Ihnen</strong></li><li><span>Protokolle</span><strong>Exportierbar</strong></li><li><span>Gedächtnis</span><strong>Bei Ihnen</strong></li></ul></article>
+<article class="tile tile-wide reveal"><h3>Modellwechsel ohne Systemwechsel</h3><p>Heute dieses Modell, morgen ein anderes. Regeln bleiben.</p>
+<div class="mini mini-models"><svg class="mark mark-blue mini-mark" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
+<p class="model-line">ChatGPT · Claude · Gemini · Copilot · Muse · eigene Agenten</p></div></article>
+</div>
+<p class="abgrenzung reveal">Kein neues Modell. Kein weiterer Agent.<br><span class="grey">Keine neue Software-Insel.</span></p></section><section class="finale" aria-labelledby="finale-title"><svg class="mark mark-white finale-mark reveal" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg>
+<h2 id="finale-title" class="reveal">Agenten arbeiten.<br>38 Tage steuert.</h2>
+<p class="finale-sub reveal">30 Minuten. Wir schauen, welche Agenten bei Ihnen schon laufen.</p>
+<div class="finale-actions reveal"><a class="btn btn-white" href="/kontakt">38 Audit anfragen</a><a class="link-arrow link-white" href="/audit">So läuft das Audit <span aria-hidden="true">›</span></a></div></section></main><footer class="footer"><div class="footer-inner">
+<div class="footer-brand"><svg class="mark mark-blue" viewBox="0 0 694 352" aria-hidden="true"><use href="#mark"/></svg><span>38 Tage</span></div>
+<p>Stefan Dirnberger · Forma SI · Kumhausen bei Landshut · Remote im DACH-Raum<br>Impressum und Datenschutz folgen vor dem öffentlichen Vertrieb.</p>
+<nav aria-label="Footer"><a href="/system">System</a><a href="/audit">Audit</a><a href="/38-tage">38 Tage</a><a href="/kontrolle">Kontrolle</a><a href="/faq">FAQ</a><a href="/kontakt">Kontakt</a></nav>
+</div></footer><script src="/script.js?v=4"></script></body></html>

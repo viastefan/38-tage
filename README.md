@@ -67,3 +67,16 @@ entsprechend ergänzen.
 - Logo-Zeichen treu zur Vorlage: offene 3 links, geschlossene 8 rechts.
 - Wenig Text, große Typo, keine Labels über Überschriften, keine Schatten-Orgien.
 - Keine erfundenen Kunden, Zahlen oder Bewertungen. Demo ist als Beispiel gekennzeichnet.
+
+
+## Seiten
+
+- `/` Startseite (kurz)
+- `/system` Steuerungsschicht
+- `/audit` 38 Audit
+- `/38-tage` Installation
+- `/kontrolle` Erlaubt/Fragen/Verboten, Protokoll, Not-Aus
+- `/faq` Fragen
+- `/kontakt` Formular per Mailprogramm
+
+Clean URLs sind in `vercel.json` aktiv, interne Links nutzen `/system` statt `/system.html`.

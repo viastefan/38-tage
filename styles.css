@@ -402,3 +402,22 @@ h3{font-size:21px;line-height:1.2;letter-spacing:-.018em;font-weight:600}
   .console-title{font-size:13px}
   .nav-cta{padding:8px 14px}
 }
+
+/* Unterseiten */
+.page-hero{max-width:var(--max);margin:0 auto;padding:clamp(140px,15vw,180px) var(--page-x) 0;text-align:center}
+.page-mark{width:clamp(110px,14vw,144px);height:auto;margin:0 auto 48px}
+.page-hero .hero-sub{margin-left:auto;margin-right:auto}
+.nav-links a[aria-current="page"]{color:var(--ink);font-weight:600}
+.tile-link{color:inherit;min-height:300px}
+.tile-link .tile-more{margin-top:auto;padding-top:36px;color:var(--blue-strong);font-size:17px;font-weight:500}
+.tile-link:hover .tile-more{text-decoration:underline}
+.teaser-days{text-align:center;padding-bottom:clamp(24px,4vw,48px)}
+.big-number{font-size:clamp(140px,24vw,260px);line-height:.95;font-weight:600;letter-spacing:-.05em;color:var(--blue)}
+.teaser-days .lead{margin-left:auto;margin-right:auto}
+.finale-page{margin-top:0;padding-top:clamp(140px,15vw,180px);min-height:100svh}
+.finale-page h1{color:#fff}
+.footer p{line-height:1.6}
+@media (max-width:640px){
+  .tile-link{min-height:0}
+  .page-hero{padding-top:128px}
+}
